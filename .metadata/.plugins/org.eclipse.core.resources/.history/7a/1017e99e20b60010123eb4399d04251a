@@ -1,0 +1,11 @@
+package test;
+
+public class StudentAlreadyExistsException extends Exception {
+	
+	
+	private Student student;
+	public StudentAlreadyExistsException() {
+		System.out.println("Student with the Identifier" +);
+	}
+
+}

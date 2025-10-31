@@ -1,0 +1,19 @@
+package test;
+
+public class Assesment {
+
+	public static void main(String[] args) throws MobileException, EmailException {
+		
+		
+		
+		Student s1 = new Student(1,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s2 = new Student(2,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s3 = new Student(3,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s4 = new Student(4,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s5 = new Student(5,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s6 = new Student(6,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s7 = new Student(7,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+		Student s8 = new Student(8,"prasad",95.20,"1234567895" , "prasad@gmail.com" , 23);
+
+	}
+}

@@ -1,0 +1,17 @@
+package test;
+
+public class Student {
+	
+	private int identifier;
+	private String name;
+	private double percentage;
+	private String mobile;
+	private String email;
+	private int age;
+	
+	
+	
+	
+	
+
+}

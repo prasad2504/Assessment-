@@ -1,0 +1,13 @@
+package test;
+
+public class StudentAlreadyExistsException extends Exception {
+	
+	
+	private Student student;
+	
+	public StudentAlreadyExistsException() {
+		this.student=student;
+		System.out.println("Student is Already Exists ");
+	}
+
+}

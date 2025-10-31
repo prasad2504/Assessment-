@@ -1,0 +1,14 @@
+package test;
+
+public class StudentAlreadyExistsException extends Exception {
+	
+	
+	
+	
+	public StudentAlreadyExistsException() {
+			
+		super("studwnet already exisg");
+//		System.out.println("Student is Already Exists ");
+	}
+
+}

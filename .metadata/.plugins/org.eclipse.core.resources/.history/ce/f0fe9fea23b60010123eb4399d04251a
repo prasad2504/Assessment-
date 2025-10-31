@@ -1,0 +1,8 @@
+package test;
+
+public class EmailException extends Exception {
+
+	public EmailException() {
+		System.out.println("Email should be ends with @gmail.com compulsory");
+	}
+}
